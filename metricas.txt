@@ -1,0 +1,5 @@
+SINTETICO
+ROC AUC: 0.7485
+Average precision: 0.4886
+Brier: 0.1541
+Matriz (umbral 0.5, ilustrativo): [[731, 31], [189, 49]]
